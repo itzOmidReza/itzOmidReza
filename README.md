@@ -3,9 +3,9 @@
 🎓 Software Engineering Student | 💻 Full-Stack Web Developer  
 I build modern, accessible, and maintainable web applications with a strong focus on clean architecture and user experience.
 
-🌐 **Website:** https://omidreza.website  
-📧 **Email:** info@omidreza.website  
-💼 **LinkedIn:** linkedin  
+🌐 **Website:** [www.itzomidreza.ir](https://www.itzomidreza.ir/)  
+📧 **Email:** itzOmidReza@gmail.com  
+💼 **LinkedIn:** [linkedin](https://www.linkedin.com/in/omidrezashahbazi/)  
 ⭐ **GitHub Followers:** ![GitHub followers](https://img.shields.io/github/followers/itzOmidReza?style=social)
 
 ---
